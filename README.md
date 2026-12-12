@@ -46,13 +46,14 @@ This project uses programmatic data cleaning, time-series segmentation, and stat
 * **Chronic Unemployment vs. Shock Volatility:** Combining mean unemployment with the Coefficient of Variation (`CV = Std_Dev / Mean`) separated two distinct state risk profiles:
   * *Chronically High Unemployment:* **Tripura** (`28.35%` mean, `21.38%` CV) and **Haryana** (`26.28%` mean, `29.68%` CV).
   * *Extreme Lockdown Shock & Volatility:* **Puducherry** (`+74.0 pp` March-to-April surge), **Tamil Nadu** (`+43.0 pp`), **Jharkhand** (`20.58%` mean, `70.17%` peak, `81.00%` CV), and **Bihar** (`18.92%` mean, `58.77%` peak, `66.75%` CV).
+* **4-Tier Regional Risk Segmentation:** Classifying all 28 states by median unemployment (`9.28%`) and volatility (`64.82%` CV) isolates regions facing dual chronic-and-shock risk (**Tier 1:** Jharkhand, Puducherry, Kerala, Tamil Nadu) from purely structural (**Tier 2**), acute lockdown-shock (**Tier 3**), and resilient (**Tier 4:** Chhattisgarh, West Bengal, Uttarakhand, Assam) markets.
 * **Urban Vulnerability:** Urban unemployment peaked at **28.2%** compared to **21.8%** in rural areas (a **6.4 percentage point** gap), reflecting sudden closures in contact-intensive urban services and informal sectors.
 * **Exogenous Shock vs. Seasonality:** Separating 2019 baseline months from 2020 lockdown months confirmed that the April–May spike was caused by the pandemic lockdown rather than normal calendar seasonality.
 * **Indicator Correlations:** Unemployment rate showed a weak negative correlation with total employed headcount (`r = -0.22`) because raw employment counts vary widely by state population size, and near-zero correlation with the Labour Participation Rate (`r = 0.00`) because strict lockdown curfews and travel halts prevented displaced workers from actively searching for jobs—temporarily excluding them from the active labour force count.
 
 ---
 
-## Visualizations Included in the Notebook
+## Visualizations & Analytical Outputs Included in the Notebook
 1. **National Average Unemployment Over Time:** Longitudinal line chart capturing pre-COVID stability and the May 2020 lockdown peak.
 2. **Regional Trajectories (Selected States):** Comparative time-series trends across Tripura, Haryana, Maharashtra, and Tamil Nadu.
 3. **Regional Distribution & Outliers (Boxplot):** Interquartile range (IQR) and outlier dispersion across all 28 regions.
@@ -61,6 +62,7 @@ This project uses programmatic data cleaning, time-series segmentation, and stat
 6. **Rural vs. Urban Comparison Over Time:** Dual-line trajectory highlighting higher urban shock sensitivity.
 7. **Monthly Unemployment Pattern (Pre-COVID vs. COVID Shock):** Calendar-month comparison separating baseline stability from lockdown distortion.
 8. **Correlation Heatmap & State Volatility Matrix:** Pearson correlation matrix (`r`) across labour indicators alongside the Top 10 state volatility (`CV`) table.
+9. **4-Tier Regional Vulnerability Matrix:** Rule-based segmentation classifying all 28 States/UTs into four strategic risk tiers using median unemployment and Coefficient of Variation (`CV`) thresholds.
 
 ---
 
@@ -73,4 +75,4 @@ This project uses programmatic data cleaning, time-series segmentation, and stat
 ## Policy & Business Recommendations
 * **Differentiated Regional Interventions:** Pair rapid MSME liquidity support and payroll relief in shock-hit industrial/service hubs (Puducherry, Tamil Nadu) with long-term skill development and investment incentives in chronically high-unemployment states (Tripura, Haryana).
 * **Urban Employment Safety Nets:** Introduce urban public-works programs and portable social security for gig and informal sector workers.
-* **Regional Credit & Demand Modeling:** Financial institutions and consumer businesses should factor state-level unemployment volatility (`CV`) into regional credit underwriting and rural-vs-urban inventory allocation.
+* **Regional Credit & Demand Modeling:** Financial institutions and consumer businesses should factor state-level unemployment volatility (`CV`) and risk tiers into regional credit underwriting and rural-vs-urban inventory allocation.
